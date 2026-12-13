@@ -1,6 +1,6 @@
 Keiyoushi contributors · eu.kanade.tachiyomi.extension.pt.hentaitecanet
-https://github.com/keiyoushi/extensions-source/tree/755aba3059995425eeab7353ea83990c944e5032
-https://github.com/keiyoushi/extensions/releases/download/755aba3-2/tachiyomi-pt.hentaitecanet-v1.6.64.apk
+https://github.com/keiyoushi/extensions-source/tree/f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc
+https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-pt.hentaitecanet-v1.6.65.apk
 core, lib-multisrc/madara, lib/i18n, src/pt/hentaitecanet
 Mihon: APK re-signed by the personal repository. Original JAR unchanged.
 

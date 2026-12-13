@@ -40,7 +40,7 @@
     "tag": "755aba3-1"
   },
   "eu.kanade.tachiyomi.extension.pt.hentaitecanet": {
-    "code": 106064,
+    "code": 106065,
     "components": [
       "core",
       "lib-multisrc/madara",
@@ -48,16 +48,16 @@
       "src/pt/hentaitecanet"
     ],
     "hashes": {
-      "apk": "fd6809cac110b58394d738b3491d0eedf70b4d8e751ac05137e23168b3594f87",
-      "jar": "52cdc9f9a4ab93f5b192dd96ce0b4a3d1ed6902e1f13151cef2528d9063c87d7"
+      "apk": "5d3bc47217ad55a1f19fe45f19e4b67e48e41573b315a945fff45f77e4cfaff4",
+      "jar": "6a681446b049ee4fd3895d47096f97ede7d9ca050111e6cb1a3eb8ea77b2af37"
     },
     "ids": [
       "275884630511919537"
     ],
     "license": "Apache-2.0",
     "method": "official",
-    "original": "https://github.com/keiyoushi/extensions/releases/download/755aba3-2/tachiyomi-pt.hentaitecanet-v1.6.64.apk",
-    "source": "755aba3059995425eeab7353ea83990c944e5032",
-    "tag": "755aba3-2"
+    "original": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-pt.hentaitecanet-v1.6.65.apk",
+    "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
+    "tag": "f8ef75b"
   }
 }
