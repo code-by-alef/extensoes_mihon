@@ -20,6 +20,36 @@
     "source": "755aba3059995425eeab7353ea83990c944e5032",
     "tag": "755aba3-0"
   },
+  "eu.kanade.tachiyomi.extension.en.mgreadio": {
+    "code": 106011,
+    "ids": [
+      "15083818169656208"
+    ],
+    "method": "local",
+    "removed": "08aaafb5835d72893a9c0c7314f618e824c0918f",
+    "snapshot": {
+      "apk": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.mgreadio-v1.6.11.apk",
+      "classification": "MIXED",
+      "code": 106011,
+      "duplicate": false,
+      "icon": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mgreadio.png",
+      "jar": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.mgreadio-v1.6.11.jar",
+      "lib": "1.6",
+      "name": "Mgread.io",
+      "package": "eu.kanade.tachiyomi.extension.en.mgreadio",
+      "sources": [
+        {
+          "id": "15083818169656208",
+          "lang": "en",
+          "message": "",
+          "mirrors": [],
+          "name": "Mgread.io",
+          "url": "https://mgread.io"
+        }
+      ],
+      "version": "1.6.11"
+    }
+  },
   "eu.kanade.tachiyomi.extension.es.mangacrab": {
     "code": 106027,
     "components": [

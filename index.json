@@ -140,27 +140,6 @@
         ]
       },
       {
-        "name": "Mgread.io",
-        "packageName": "eu.kanade.tachiyomi.extension.en.mgreadio",
-        "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.mgreadio-v1.6.11.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mgreadio.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.mgreadio-v1.6.11.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "15083818169656208",
-            "name": "Mgread.io",
-            "language": "en",
-            "homeUrl": "https://mgread.io"
-          }
-        ]
-      },
-      {
         "name": "HManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.hmanga",
         "resources": {
@@ -566,7 +545,7 @@
         ]
       },
       {
-        "name": "Sakura Mang\u00e1s",
+        "name": "Sakura Mangás",
         "packageName": "eu.kanade.tachiyomi.extension.pt.sakuramangas",
         "resources": {
           "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.sakuramangas-v1.6.2.apk",
@@ -580,7 +559,7 @@
         "sources": [
           {
             "id": "5312747352055987615",
-            "name": "Sakura Mang\u00e1s",
+            "name": "Sakura Mangás",
             "language": "pt-BR",
             "homeUrl": "https://sakuramangas.org"
           }
