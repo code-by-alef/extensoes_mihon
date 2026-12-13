@@ -12,23 +12,24 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.comix-v1.6.66.apk",
+          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.comix-v1.6.70.apk",
           "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.comix.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.comix-v1.6.66.jar"
+          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.comix-v1.6.70.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
+        "versionCode": "106070",
+        "versionName": "1.6.70",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "7537715367149829912",
             "name": "Comix",
             "language": "en",
-            "homeUrl": "https://comix.to",
+            "homeUrl": "https://comix.li",
             "mirrorUrls": [
-              "https://comix.to",
-              "https://comix.ws"
+              "https://comix.li",
+              "https://comix.ws",
+              "https://comix.st"
             ]
           }
         ]

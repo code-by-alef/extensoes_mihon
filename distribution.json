@@ -1,4 +1,25 @@
 {
+  "eu.kanade.tachiyomi.extension.en.comix": {
+    "code": 106070,
+    "components": [
+      "core",
+      "lib/cronet",
+      "lib/cronetruntime",
+      "src/en/comix"
+    ],
+    "hashes": {
+      "apk": "54c1f1467f7aaacceb0e6435b181c8a507271ec3a5e7de5c3614d55c7d8bb19d",
+      "jar": "28816e0ebdfb7ec774604a24afac4d13769764fe364d322f9a4fcfb53a094439"
+    },
+    "ids": [
+      "7537715367149829912"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/755aba3-0/tachiyomi-en.comix-v1.6.70.apk",
+    "source": "755aba3059995425eeab7353ea83990c944e5032",
+    "tag": "755aba3-0"
+  },
   "eu.kanade.tachiyomi.extension.es.mangacrab": {
     "code": 106027,
     "components": [
