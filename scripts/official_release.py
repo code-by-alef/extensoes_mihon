@@ -205,6 +205,30 @@ def runtime_notice(path):
             return text.decode("utf-8")
 
 
+def icon_pixels(blob):
+    # Android's resource compiler can recompress a PNG without changing a pixel.
+    from PIL import Image
+
+    with Image.open(io.BytesIO(blob), formats=["PNG"]) as picture:
+        if max(picture.size) > 1024 or picture.is_animated:
+            raise ValueError("Dimensões ou animação incompatíveis no ícone.")
+        picture.verify()
+    with Image.open(io.BytesIO(blob), formats=["PNG"]) as picture:
+        return picture.size, picture.convert("RGBA").tobytes()
+
+
+def verified_icon(directory, icon_path, published):
+    if not published.startswith(b"\x89PNG\r\n\x1a\n"):
+        raise ValueError("Ícone oficial inválido.")
+    with ZipFile(directory/"original.apk") as apk:
+        signed = apk.read(icon_path)
+    if signed != published:
+        with ZipFile(directory/"original.jar") as jar:
+            if jar.read(icon_path) != signed or icon_pixels(signed) != icon_pixels(published):
+                raise ValueError("O ícone oficial diverge do APK assinado.")
+    return signed
+
+
 def download(row, directory):
     tag = check(row, row["package"], ids(row))
     rev, hashes = release(tag)
@@ -224,11 +248,10 @@ def download(row, directory):
     files, meta = verify_apk(directory/"original.apk", row, KEY)
     verify_jar(directory/"original.jar", row)
     icon = catalogs.content(row["icon"], 1024*1024)
-    if files.get(meta["iconPath"]) != sha(icon):
-        raise ValueError("O ícone oficial diverge do APK assinado.")
-    if not icon.startswith(b"\x89PNG\r\n\x1a\n"):
-        raise ValueError("O ícone oficial diverge do APK assinado.")
-    (directory/"icon.png").write_bytes(icon)
+    signed_icon = verified_icon(directory, meta["iconPath"], icon)
+    if files.get(meta["iconPath"]) != sha(signed_icon):
+        raise ValueError("Ícone do APK alterado durante a validação.")
+    (directory/"icon.png").write_bytes(signed_icon)
     if sha((Path(__file__).resolve().parents[1]/"LICENSE").read_bytes().replace(b"\r\n", b"\n")) != LICENSE:
         raise ValueError("Licença de distribuição local divergente.")
     proof = dict(entry=row, tag=tag, source=rev, hashes=verified, certificate=KEY,
