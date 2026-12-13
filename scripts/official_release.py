@@ -4,6 +4,7 @@ from __future__ import annotations
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
@@ -24,6 +25,8 @@ PERSONAL = "6e6be06042e9a4a7c641fc5acd2144beae6dee3cba0cb6e09a0d83a20e21508c"
 LICENSE = "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
 ASSET = re.compile(r"https://github\.com/keiyoushi/extensions/releases/download/([\w.-]+)/([\w.-]+)")
 ICON = re.compile(r"https://cdn\.jsdelivr\.net/gh/keiyoushi/extensions-source@[\w.-]+/(src/\w+/\w+)/res/mipmap-xhdpi/ic_launcher\.png")
+CHROMIUM_LICENSE = "8c19aaf4ec1d6a59bb2c946461110cc5aac2bdc5b9d2d79336e46354fc9f1d8a"
+CHROMIUM_PATH = "lib/cronetruntime/resources/chromium/LICENSE"
 NOTICE = re.compile(r"(?i)(?:^|/)(?:licen[cs]e|notice|copying|copyright|attribution|authors)(?:[.-]|$)")
 
 
@@ -117,6 +120,10 @@ def component(revision, module):
         raise ValueError("Lista de licenças incompleta.")
     for file in listing["tree"]:
         path = file["path"]
+        if module+"/"+path == CHROMIUM_PATH:
+            if sha(catalogs.content(f"https://raw.githubusercontent.com/{SOURCE}/{revision}/{CHROMIUM_PATH}")) != CHROMIUM_LICENSE:
+                raise ValueError("Licença do Chromium alterada. Revise antes de redistribuir.")
+            continue
         if NOTICE.search(path) and (module or path != "LICENSE"):
             raise ValueError(f"Revise a licença específica de {module}/{path} antes de redistribuir.")
     raw = f"https://raw.githubusercontent.com/{SOURCE}/{revision}/"
@@ -183,6 +190,21 @@ def metadata(row):
                          for s in row["sources"]])
 
 
+def runtime_notice(path):
+    with ZipFile(path) as outer:
+        runtime = outer.getinfo("assets/cronet-runtime.apk")
+        if runtime.file_size > catalogs.MAX_ARTIFACT:
+            raise ValueError("Runtime Cronet acima do limite.")
+        with ZipFile(io.BytesIO(outer.read(runtime))) as nested:
+            notices = [i for i in nested.infolist() if NOTICE.search(i.filename)]
+            if len(notices) != 1 or notices[0].filename != "chromium/LICENSE" or notices[0].file_size > 16384:
+                raise ValueError("Avisos do runtime Cronet incompletos ou desconhecidos.")
+            text = nested.read(notices[0])
+            if sha(text) != CHROMIUM_LICENSE:
+                raise ValueError("Aviso do Chromium divergente no artefato.")
+            return text.decode("utf-8")
+
+
 def download(row, directory):
     tag = check(row, row["package"], ids(row))
     rev, hashes = release(tag)
@@ -211,6 +233,11 @@ def download(row, directory):
         raise ValueError("Licença de distribuição local divergente.")
     proof = dict(entry=row, tag=tag, source=rev, hashes=verified, certificate=KEY,
                  components=licenses(rev, module_for(row)), license="Apache-2.0")
+    if "lib/cronetruntime" in proof["components"] or "assets/cronet-runtime.apk" in files:
+        notice = runtime_notice(directory/"original.apk")
+        if runtime_notice(directory/"original.jar") != notice:
+            raise ValueError("Os avisos do Chromium divergem entre APK e JAR.")
+        proof["chromiumNotice"] = notice
     (directory/"official.json").write_text(json.dumps(proof, ensure_ascii=False), "utf-8")
     return proof
 

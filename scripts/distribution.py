@@ -53,6 +53,6 @@ def save_release(repo, pkg, code, ids, proof=None, *, method="local"):
                                 + ", ".join(proof["components"]) + "\n"
                                 + ("Usagi: original APK wrapped for TsukiMix." if proof.get("usagi") else
                                    "Mihon: APK re-signed by the personal repository. Original JAR unchanged.")
-                                + "\n\n" + text, "utf-8")
+                                + "\n\n" + text + ("\n\n" + proof["chromiumNotice"] if proof.get("chromiumNotice") else ""), "utf-8")
     records[pkg] = entry
     write(repo, records)
