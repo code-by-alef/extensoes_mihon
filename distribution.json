@@ -38,5 +38,26 @@
     "original": "https://github.com/keiyoushi/extensions/releases/download/755aba3-1/tachiyomi-es.mangacrab-v1.6.27.apk",
     "source": "755aba3059995425eeab7353ea83990c944e5032",
     "tag": "755aba3-1"
+  },
+  "eu.kanade.tachiyomi.extension.pt.hentaitecanet": {
+    "code": 106064,
+    "components": [
+      "core",
+      "lib-multisrc/madara",
+      "lib/i18n",
+      "src/pt/hentaitecanet"
+    ],
+    "hashes": {
+      "apk": "fd6809cac110b58394d738b3491d0eedf70b4d8e751ac05137e23168b3594f87",
+      "jar": "52cdc9f9a4ab93f5b192dd96ce0b4a3d1ed6902e1f13151cef2528d9063c87d7"
+    },
+    "ids": [
+      "275884630511919537"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/755aba3-2/tachiyomi-pt.hentaitecanet-v1.6.64.apk",
+    "source": "755aba3059995425eeab7353ea83990c944e5032",
+    "tag": "755aba3-2"
   }
 }
