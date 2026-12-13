@@ -45,7 +45,7 @@ def locate_aapt2() -> Path:
     raise ValueError("aapt2 indisponível. Configure o Android SDK com Android Build Tools.")
 
 
-def inspect_apk(apk: Path) -> dict:
+def inspect_apk(apk: Path, *, require_usagi_api: bool = True) -> dict:
     try:
         with zipfile.ZipFile(apk) as archive:
             with archive.open("AndroidManifest.xml") as manifest:
@@ -78,7 +78,7 @@ def inspect_apk(apk: Path) -> dict:
     lib = lib_version[1] if lib_version else ".".join(package[3].split(".")[:2])
     if tree.returncode or not entry:
         raise ValueError("O manifesto não declara uma classe ou fábrica de extensão Mihon.")
-    if lib not in {"1.4", "1.5", "1.6"}:
+    if require_usagi_api and lib not in {"1.4", "1.5", "1.6"}:
         raise ValueError(f"API de extensão {lib} incompatível com o TsukiMix do Usagi 1.2.")
 
     icon = re.search(r"^application-icon-320:'([^']+)'", badging.stdout, re.M)

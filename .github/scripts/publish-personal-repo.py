@@ -12,6 +12,7 @@ from zipfile import BadZipFile, ZipFile
 
 from personal_build import BUNDLE, MODULE, save, summary
 
+import distribution
 import index_pb2
 from google.protobuf import json_format
 
@@ -71,9 +72,12 @@ def apksigner() -> Path:
 
 
 def get_certificate_sha256(apk: Path) -> str:
+    env = os.environ.copy()
+    if os.name == "nt" and not (Path(env.get("JAVA_HOME", "")) / "bin/java.exe").is_file():
+        env.pop("JAVA_HOME", None)
     result = subprocess.run(
         [str(apksigner()), "verify", "--print-certs", str(apk)],
-        capture_output=True,
+        env=env, capture_output=True,
         text=True,
         check=False,
     )
@@ -111,21 +115,42 @@ def candidate(row, directory, expected_key):
     module, package_name = row["module"], row["package"]
     if not MODULE.fullmatch(module) or not re.fullmatch(r"eu\.kanade\.tachiyomi\.extension\.[\w.]+", package_name):
         raise ValueError("Módulo ou pacote inválido")
-    info = json.loads((directory/"keiyoushi-source-info.json").read_text(encoding="utf-8"))
-    release = json.loads((directory/"output-metadata.json").read_text(encoding="utf-8"))
-    element, = release["elements"]
+    if row.get("method") == "official":
+        import official_release as official
+
+        request = row["request"]
+        proof = json.loads((directory/"official.json").read_text("utf-8"))
+        entry = proof["entry"]
+        official.check(entry, package_name, request["ids"])
+        if (request["method"] != "official" or expected_key != official.PERSONAL
+                or official.identity(entry) != request["identity"]
+                or official.module_for(entry) != module or proof["source"] != request["source"]
+                or proof["hashes"] != request["hashes"] or proof["certificate"] != official.KEY):
+            raise SigningError("Origem não autorizada ou chave pessoal incompatível.")
+        original, jar = directory/"original.apk", directory/"original.jar"
+        apk = directory / entry["apk"].split("/")[-1]
+        if (official.sha(original.read_bytes()) != proof["hashes"]["apk"]
+                or official.sha(jar.read_bytes()) != proof["hashes"]["jar"]
+                or official.verify_apk(original, entry, official.KEY)[0] != official.verify_apk(apk, entry, expected_key)[0]):
+            raise SigningError("Integridade ou conteúdo divergente após reassinatura.")
+        info = official.metadata(entry)
+    else:
+        info = json.loads((directory/"keiyoushi-source-info.json").read_text(encoding="utf-8"))
+        release = json.loads((directory/"output-metadata.json").read_text(encoding="utf-8"))
+        element, = release["elements"]
+        apk, = directory.glob("*.apk")
+        jar, = directory.glob("*.jar")
+        if (release["applicationId"] != package_name or info["module"] != module[4:].replace("/", ".")
+                or release["variantName"] != "release" or element["outputFile"] != apk.name
+                or element["versionCode"] != info["versionCode"] or element["versionName"] != info["versionName"]):
+            raise ValueError("Metadados de release divergentes")
     version = info["versionName"]
     if not re.fullmatch(r"[0-9]+(?:\.[0-9]+)+", version):
         raise ValueError("Versão de release inválida")
     stem = "tachiyomi-" + package_name.removeprefix("eu.kanade.tachiyomi.extension.") + "-v" + version
-    apk, = directory.glob("*.apk")
-    jar, = directory.glob("*.jar")
     apk_name, jar_name = stem+".apk", stem+".jar"
-    if (release["applicationId"] != package_name or info["packageName"] != package_name or
-        info["module"] != module[4:].replace("/", ".") or release["variantName"] != "release" or
-        element["outputFile"] != apk.name or element["versionCode"] != info["versionCode"] or
-        element["versionName"] != version or apk.name.replace("-release.apk", ".apk") != apk_name or
-        jar.name.replace("-release.jar", ".jar") != jar_name or not info["sources"]):
+    if (info["packageName"] != package_name or apk.name.replace("-release.apk", ".apk") != apk_name or
+        (row.get("method") != "official" and jar.name.replace("-release.jar", ".jar") != jar_name) or not info["sources"]):
         raise ValueError("Identidade ou metadados de release divergentes")
     try:
         fingerprint = get_certificate_sha256(apk)
@@ -177,6 +202,7 @@ def candidate(row, directory, expected_key):
                     language=source["lang"],
                     homeUrl=source["baseUrl"],
                     mirrorUrls=source.get("mirrorUrls", []),
+                    **({"message":source["message"]} if source.get("message") else {}),
                 )
                 for source in sources
             ],
@@ -246,7 +272,9 @@ def publish_valid(rows, bundle, repo, fresh=False):
     legacy = old.copy()
     modern = by_package(index.extensionList.extensions, lambda i: i.packageName)
     certificate = index.signingKey
+    policies = distribution.read(repo)
     accepted = {}
+    changes = {}
     for row in rows:
         if row["status"] != "built":
             continue
@@ -256,6 +284,17 @@ def publish_valid(rows, bundle, repo, fresh=False):
             data = candidate(row, bundle / row["module"], certificate)
             item, ext, key, apk, jar, icons = data
             pkg = item["pkg"]
+            request = row.get("request", {})
+            source_ids = sorted(s["id"] for s in item["sources"])
+            if request:
+                if (request["module"] != row["module"] or request["package"] != pkg or request["code"] != item["code"]
+                        or request["ids"] != source_ids or request["method"] != row.get("method", "custom")
+                        or subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=repo, text=True).strip() != request["base"]):
+                    raise ValueError("A distribuição mudou desde a autorização.")
+                if any(s["id"] in source_ids for k, other in old.items() if k != pkg for s in other["sources"]):
+                    raise ValueError("ID já utilizado por outra extensão.")
+            distribution.guard(policies.get(pkg), item["code"], source_ids, method=row.get("method", "local"),
+                               authorize=bool(request))
             if pkg in accepted or (pkg in old and old[pkg]["code"] > item["code"]):
                 raise ValueError("Pacote duplicado ou tentativa de regressão da versão")
             if pkg in old:
@@ -268,6 +307,7 @@ def publish_valid(rows, bundle, repo, fresh=False):
                     continue
             certificate = key
             accepted[pkg] = data
+            changes[pkg] = row
         except SigningError as error:
             row.update(status="signing", reason=str(error))
         except (ValueError, OSError, BadZipFile, KeyError, ET.ParseError, subprocess.CalledProcessError, TypeError) as error:
@@ -277,6 +317,12 @@ def publish_valid(rows, bundle, repo, fresh=False):
     for sub in ("apk", "jar", "icon"):
         (repo/sub).mkdir(exist_ok=True)
     for pkg, (item, ext, key, apk, jar, icons) in accepted.items():
+        change = changes[pkg]
+        proof = (json.loads((bundle/change["module"]/"official.json").read_text("utf-8"))
+                 if change.get("method") == "official" else None)
+        if change.get("method") or pkg in policies:
+            distribution.save_release(repo, pkg, item["code"], [s["id"] for s in item["sources"]], proof,
+                                      method=change.get("request", {}).get("method", policies.get(pkg, {}).get("method", "local")))
         legacy[pkg], modern[pkg] = item, ext
         shutil.copyfile(apk, repo / "apk" / item["apk"])
         shutil.copyfile(jar, repo / "jar" / ext.resources.jarUrl.rsplit("/", 1)[1])
@@ -311,4 +357,7 @@ if __name__ == "__main__":
     rows = report["modules"]
     publish_valid(rows, BUNDLE, REPO_DIR, os.environ.get("FRESH") == "true")
     save(rows, BUNDLE/"publication.json")
+    if any(row.get("request") and row["status"] != "ready" for row in rows):
+        summary(rows)
+        raise ValueError("Distribuição individual recusada. Consulte o relatório de validação.")
     summary(rows)
