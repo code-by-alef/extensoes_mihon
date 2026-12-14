@@ -41,6 +41,25 @@
     "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
     "tag": "f8ef75b"
   },
+  "eu.kanade.tachiyomi.extension.en.mangakatana": {
+    "code": 106003,
+    "components": [
+      "core",
+      "src/en/mangakatana"
+    ],
+    "hashes": {
+      "apk": "705fc2cb0dc444cd4f9986660d8ee47f9fb1c9fd1579eb005e6a642b66d323f2",
+      "jar": "5042fa6ddfa7214ed3971a0941ce3c7673c85b74fadd842b6f746bf0a2c48177"
+    },
+    "ids": [
+      "3170561626848540385"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-en.mangakatana-v1.6.3.apk",
+    "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
+    "tag": "f8ef75b"
+  },
   "eu.kanade.tachiyomi.extension.en.mgreadio": {
     "code": 106012,
     "ids": [
