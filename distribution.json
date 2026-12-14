@@ -107,6 +107,25 @@
     "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
     "tag": "f8ef75b"
   },
+  "eu.kanade.tachiyomi.extension.pt.megahentai": {
+    "code": 106001,
+    "components": [
+      "core",
+      "src/pt/megahentai"
+    ],
+    "hashes": {
+      "apk": "5ae2fc0b6c26ca1bb9aa77c0c3963e8fd76e6a610dbd9f7af5db81c57293ce0b",
+      "jar": "2e9c5006397fc24ab2fa89ec9e5f503b4989f7b672580a962ac052c013293eca"
+    },
+    "ids": [
+      "6293316436960053544"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/755aba3-3/tachiyomi-pt.megahentai-v1.6.1.apk",
+    "source": "755aba3059995425eeab7353ea83990c944e5032",
+    "tag": "755aba3-3"
+  },
   "eu.kanade.tachiyomi.extension.pt.tiamanhwa": {
     "code": 106068,
     "components": [
