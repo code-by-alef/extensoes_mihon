@@ -38,13 +38,13 @@
         "name": "Hentai4Free",
         "packageName": "eu.kanade.tachiyomi.extension.en.hentai4free",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.hentai4free-v1.6.61.apk",
+          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.hentai4free-v1.6.65.apk",
           "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.hentai4free.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.hentai4free-v1.6.61.jar"
+          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.hentai4free-v1.6.65.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106061",
-        "versionName": "1.6.61",
+        "versionCode": "106065",
+        "versionName": "1.6.65",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

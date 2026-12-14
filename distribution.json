@@ -20,6 +20,27 @@
     "source": "755aba3059995425eeab7353ea83990c944e5032",
     "tag": "755aba3-0"
   },
+  "eu.kanade.tachiyomi.extension.en.hentai4free": {
+    "code": 106065,
+    "components": [
+      "core",
+      "lib-multisrc/madara",
+      "lib/i18n",
+      "src/en/hentai4free"
+    ],
+    "hashes": {
+      "apk": "e4be2d38cd084542716702ec55dd2a99cef9da25c4385dad101875ad0086860e",
+      "jar": "f8ca7d93bd9c737a593bada1be555922939735967f325b45d9d11f5990919520"
+    },
+    "ids": [
+      "6625474581258090106"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-en.hentai4free-v1.6.65.apk",
+    "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
+    "tag": "f8ef75b"
+  },
   "eu.kanade.tachiyomi.extension.en.mgreadio": {
     "code": 106012,
     "ids": [
