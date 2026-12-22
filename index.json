@@ -3,18 +3,18 @@
   "badgeLabel": "ME",
   "signingKey": "6e6be06042e9a4a7c641fc5acd2144beae6dee3cba0cb6e09a0d83a20e21508c",
   "contact": {
-    "website": "https://github.com/code-by-alef/minhas-extensoes"
+    "website": "https://github.com/code-by-alef/extensoes_mihon"
   },
-  "iconUrl": "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes/repo/android-chrome-192x192.png",
+  "iconUrl": "https://raw.githubusercontent.com/code-by-alef/extensoes_mihon/repo/android-chrome-192x192.png",
   "extensionList": {
     "extensions": [
       {
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.comix-v1.6.70.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.comix.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.comix-v1.6.70.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-en.comix-v1.6.70.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.en.comix.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-en.comix-v1.6.70.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106070",
@@ -38,9 +38,9 @@
         "name": "Hentai4Free",
         "packageName": "eu.kanade.tachiyomi.extension.en.hentai4free",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.hentai4free-v1.6.65.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.hentai4free.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.hentai4free-v1.6.65.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-en.hentai4free-v1.6.65.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.en.hentai4free.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-en.hentai4free-v1.6.65.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106065",
@@ -59,9 +59,9 @@
         "name": "HentaiRead",
         "packageName": "eu.kanade.tachiyomi.extension.en.hentairead",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.hentairead-v1.6.5.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.hentairead.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.hentairead-v1.6.5.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-en.hentairead-v1.6.5.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.en.hentairead.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-en.hentairead-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -80,9 +80,9 @@
         "name": "Hiperdex",
         "packageName": "eu.kanade.tachiyomi.extension.en.hiperdex",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.hiperdex-v1.6.92.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.hiperdex.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.hiperdex-v1.6.92.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-en.hiperdex-v1.6.92.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.en.hiperdex.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-en.hiperdex-v1.6.92.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106092",
@@ -101,9 +101,9 @@
         "name": "MangaKatana",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangakatana",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.mangakatana-v1.6.3.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mangakatana.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.mangakatana-v1.6.3.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-en.mangakatana-v1.6.3.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mangakatana.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-en.mangakatana-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -122,9 +122,9 @@
         "name": "MangaGeko",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangarawclub",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.mangarawclub-v1.6.2.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mangarawclub.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.mangarawclub-v1.6.2.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-en.mangarawclub-v1.6.2.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mangarawclub.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-en.mangarawclub-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -143,9 +143,9 @@
         "name": "Mgread.io",
         "packageName": "eu.kanade.tachiyomi.extension.en.mgreadio",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-en.mgreadio-v1.6.13.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mgreadio.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-en.mgreadio-v1.6.13.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-en.mgreadio-v1.6.13.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.en.mgreadio.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-en.mgreadio-v1.6.13.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106013",
@@ -164,9 +164,9 @@
         "name": "HManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.hmanga",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.hmanga-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.hmanga.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.hmanga-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.hmanga-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.hmanga.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.hmanga-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -185,9 +185,9 @@
         "name": "Komiwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.komiwa",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.komiwa-v1.6.8.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.komiwa.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.komiwa-v1.6.8.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.komiwa-v1.6.8.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.komiwa.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.komiwa-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -206,9 +206,9 @@
         "name": "LectorXD",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectorxd",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.lectorxd-v1.6.6.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.lectorxd.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.lectorxd-v1.6.6.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.lectorxd-v1.6.6.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.lectorxd.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.lectorxd-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -227,9 +227,9 @@
         "name": "LeerCapitulo",
         "packageName": "eu.kanade.tachiyomi.extension.es.leercapitulo",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.leercapitulo-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.leercapitulo.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.leercapitulo-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.leercapitulo-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.leercapitulo.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.leercapitulo-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -248,9 +248,9 @@
         "name": "LeerMangaEsp",
         "packageName": "eu.kanade.tachiyomi.extension.es.leermangaesp",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.leermangaesp-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.leermangaesp.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.leermangaesp-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.leermangaesp-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.leermangaesp.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.leermangaesp-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -269,9 +269,9 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.mangacrab-v1.6.27.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.mangacrab.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.mangacrab-v1.6.27.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.mangacrab-v1.6.27.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.mangacrab.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.mangacrab-v1.6.27.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106027",
@@ -290,9 +290,9 @@
         "name": "ManhwaWeb",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwaweb",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.manhwaweb-v1.6.17.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.manhwaweb.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.manhwaweb-v1.6.17.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.manhwaweb-v1.6.17.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.manhwaweb.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.manhwaweb-v1.6.17.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106017",
@@ -311,9 +311,9 @@
         "name": "Olympus Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.es.olympusscanlation",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.olympusscanlation-v1.6.5.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.olympusscanlation.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.olympusscanlation-v1.6.5.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.olympusscanlation-v1.6.5.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.olympusscanlation.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.olympusscanlation-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -332,9 +332,9 @@
         "name": "Shadow Manga",
         "packageName": "eu.kanade.tachiyomi.extension.es.shadowmanga",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.shadowmanga-v1.6.6.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.shadowmanga.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.shadowmanga-v1.6.6.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.shadowmanga-v1.6.6.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.shadowmanga.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.shadowmanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -359,9 +359,9 @@
         "name": "TMOHentai (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.tmohentaiunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.tmohentaiunoriginal-v1.6.2.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.tmohentaiunoriginal.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.tmohentaiunoriginal-v1.6.2.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.tmohentaiunoriginal-v1.6.2.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.tmohentaiunoriginal.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.tmohentaiunoriginal-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -380,9 +380,9 @@
         "name": "TuManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.tumanga",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.tumanga-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.tumanga.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.tumanga-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.tumanga-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.tumanga.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.tumanga-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -401,9 +401,9 @@
         "name": "ZonaTMO.org (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -422,9 +422,9 @@
         "name": "Rawkuma",
         "packageName": "eu.kanade.tachiyomi.extension.ja.rawkuma",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-ja.rawkuma-v1.6.44.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.ja.rawkuma.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-ja.rawkuma-v1.6.44.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-ja.rawkuma-v1.6.44.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.ja.rawkuma.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-ja.rawkuma-v1.6.44.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106044",
@@ -443,9 +443,9 @@
         "name": "Hentai da Tia",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaidatia",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.hentaidatia-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.hentaidatia.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.hentaidatia-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.hentaidatia-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.hentaidatia.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.hentaidatia-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -464,9 +464,9 @@
         "name": "Hentai Teca.net",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaitecanet",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.hentaitecanet-v1.6.65.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.hentaitecanet.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.hentaitecanet-v1.6.65.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.hentaitecanet-v1.6.65.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.hentaitecanet.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.hentaitecanet-v1.6.65.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106065",
@@ -485,9 +485,9 @@
         "name": "HipercooL",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hipercool",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.hipercool-v1.6.66.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.hipercool.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.hipercool-v1.6.66.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.hipercool-v1.6.66.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.hipercool.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.hipercool-v1.6.66.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106066",
@@ -506,9 +506,9 @@
         "name": "MegaHentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.megahentai",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.megahentai-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.megahentai.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.megahentai-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.megahentai-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.megahentai.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.megahentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -527,9 +527,9 @@
         "name": "Muito Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.muitohentai",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.muitohentai-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.muitohentai.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.muitohentai-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.muitohentai-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.muitohentai.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.muitohentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -548,9 +548,9 @@
         "name": "Mundo Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mundohentai",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.mundohentai-v1.6.1.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.mundohentai.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.mundohentai-v1.6.1.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.mundohentai-v1.6.1.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.mundohentai.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.mundohentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -569,9 +569,9 @@
         "name": "Sakura Mang\u00e1s",
         "packageName": "eu.kanade.tachiyomi.extension.pt.sakuramangas",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.sakuramangas-v1.6.2.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.sakuramangas.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.sakuramangas-v1.6.2.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.sakuramangas-v1.6.2.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.sakuramangas.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.sakuramangas-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -590,9 +590,9 @@
         "name": "Tia Manhwa",
         "packageName": "eu.kanade.tachiyomi.extension.pt.tiamanhwa",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/apk/tachiyomi-pt.tiamanhwa-v1.6.68.apk",
-          "iconUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.tiamanhwa.png",
-          "jarUrl": "https://github.com/code-by-alef/minhas-extensoes/raw/repo/jar/tachiyomi-pt.tiamanhwa-v1.6.68.jar"
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.tiamanhwa-v1.6.68.apk",
+          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.tiamanhwa.png",
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.tiamanhwa-v1.6.68.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106068",
