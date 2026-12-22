@@ -7,7 +7,7 @@ from pathlib import Path
 
 from mihon_modules import MODULE, dependencies, module_roots, records
 
-REPOSITORY = "code-by-alef/minhas-extensoes"
+REPOSITORY = "code-by-alef/extensoes_mihon"
 LIST = "personal-extensions.txt"
 INPUT = re.compile(r"(?:build\.gradle\.kts|src/.+\.(?:kt|java|aidl|proto)|res/.+\.(?:png|xml|webp|jpg|jpeg|json|ttf|otf)|"
                    r"assets/.+\.(?:js|css|json|html|txt|bin|wasm|png)|AndroidManifest\.xml|(?:consumer-rules|proguard-rules)\.pro)")

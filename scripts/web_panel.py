@@ -532,7 +532,7 @@ __MIHON_PENDING__
 <div class="card">
 <h2>Publicação no GitHub</h2>
 <p id="usagi-auth" role="status">Consultando acesso ao GitHub…</p>
-<p><a id="usagi-repository" href="https://github.com/code-by-alef/minhas-extensoes-usagi">Repositório Usagi</a></p>
+<p><a id="usagi-repository" href="https://github.com/code-by-alef/extensoes_usagi">Repositório Usagi</a></p>
 <label for="usagi-catalog">URL do catálogo</label>
 <input id="usagi-catalog" type="text" readonly>
 <button id="usagi-copy-catalog" class="secondary" type="button">Copiar URL do catálogo</button>
@@ -850,7 +850,7 @@ for (const root of document.querySelectorAll('.pending-panel')) {
       const commit = document.createElement('small');
       commit.textContent = 'Commit ' + row.options.commit.slice(0, 12) + ' · ' + (row.options.remoteStatus || 'preparado');
       detail.append(commit);
-      if (/^https:\/\/github\.com\/code-by-alef\/minhas-extensoes\/actions\/runs\/\d+$/.test(row.options.runUrl || '')) {
+      if (/^https:\/\/github\.com\/code-by-alef\/extensoes_mihon\/actions\/runs\/\d+$/.test(row.options.runUrl || '')) {
         const run = document.createElement('a');
         run.href = row.options.runUrl;
         run.textContent = 'Abrir execução no GitHub Actions';

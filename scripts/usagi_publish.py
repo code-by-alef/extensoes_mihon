@@ -20,7 +20,7 @@ from urllib.request import Request, urlopen
 from auto_add_site import ROOT
 from usagi_extensions import MAX_UPLOAD, OUTPUT, inspect_apk
 
-REPOSITORY = "code-by-alef/minhas-extensoes-usagi"
+REPOSITORY = "code-by-alef/extensoes_usagi"
 GITHUB_URL = f"https://github.com/{REPOSITORY}"
 RAW_URL = f"https://raw.githubusercontent.com/{REPOSITORY}/main"
 CATALOG_URL = f"{RAW_URL}/index.json"
@@ -279,7 +279,7 @@ def update_checkout(checkout: Path, jar: Path, entry: dict, icon: bytes, source:
     attribution = checkout / "ATTRIBUTION.md"
     old = attribution.read_text(encoding="utf-8") if attribution.exists() else "# Atribuições\n\n"
     note = (
-        f"- `{package}` — [código do módulo](https://github.com/code-by-alef/minhas-extensoes/tree/main/{source}), "
+        f"- `{package}` — [código do módulo](https://github.com/code-by-alef/extensoes_mihon/tree/main/{source}), "
         "baseada no projeto [Keiyoushi](https://github.com/keiyoushi/extensions-source), "
         "licença Apache 2.0. O APK é distribuído dentro de um JAR para o TsukiMix.\n"
     )
