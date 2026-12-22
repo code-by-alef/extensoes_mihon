@@ -15,6 +15,7 @@ from personal_build import BUNDLE, MODULE, save, summary
 import distribution
 import index_pb2
 from google.protobuf import json_format
+from mihon_git import ASSETS_URL as REPO_RAW_BASE_URL, GITHUB_URL as REPOSITORY_WEBSITE, RAW_URL
 
 APPLICATION_ICON_320_REGEX = re.compile(
     r"^application-icon-320:'([^']+)'", re.MULTILINE
@@ -27,14 +28,9 @@ CERTIFICATE_SHA256_REGEX = re.compile(
 )
 LANGUAGE_REGEX = re.compile(r"tachiyomi-([^.]+)")
 
-REPOSITORY_WEBSITE = "https://github.com/code-by-alef/minhas-extensoes"
-REPO_RAW_BASE_URL = "https://github.com/code-by-alef/minhas-extensoes/raw/repo"
-INDEX_V2_URL = f"{REPO_RAW_BASE_URL}/index.pb"
+INDEX_V2_URL = f"{RAW_URL}/index.pb"
 REPOSITORY_ICON_FILE = "android-chrome-192x192.png"
-REPOSITORY_ICON_URL = (
-    "https://raw.githubusercontent.com/code-by-alef/minhas-extensoes/repo/"
-    f"{REPOSITORY_ICON_FILE}"
-)
+REPOSITORY_ICON_URL = f"{RAW_URL}/{REPOSITORY_ICON_FILE}"
 SOURCE_DIR = Path(__file__).resolve().parents[2]
 REPO_DIR = Path.cwd()
 
@@ -247,7 +243,10 @@ def catalogs(repo):
     meta = json.loads((repo/"repo.json").read_text(encoding="utf-8"))
     modern = by_package(pb.extensionList.extensions, lambda i: i.packageName)
     if (pb != pretty or modern.keys() != legacy.keys() or not pb.signingKey or
-        pb.signingKey != meta["meta"]["signingKeyFingerprint"] or meta["index_v2"] != INDEX_V2_URL):
+        pb.signingKey != meta["meta"]["signingKeyFingerprint"] or
+        meta["index_v2"] not in (INDEX_V2_URL, f"{REPO_RAW_BASE_URL}/index.pb") or
+        pb.contact.website != REPOSITORY_WEBSITE or meta["meta"]["website"] != REPOSITORY_WEBSITE or
+        pb.iconUrl != REPOSITORY_ICON_URL):
         raise ValueError("Os índices existentes ou a chave do repositório divergem")
     for pkg, item in legacy.items():
         ext = modern[pkg]

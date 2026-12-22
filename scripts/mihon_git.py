@@ -8,6 +8,9 @@ from pathlib import Path
 from mihon_modules import MODULE, dependencies, module_roots, records
 
 REPOSITORY = "code-by-alef/extensoes_mihon"
+GITHUB_URL = f"https://github.com/{REPOSITORY}"
+RAW_URL = f"https://raw.githubusercontent.com/{REPOSITORY}/repo"
+ASSETS_URL = f"{GITHUB_URL}/raw/repo"
 LIST = "personal-extensions.txt"
 INPUT = re.compile(r"(?:build\.gradle\.kts|src/.+\.(?:kt|java|aidl|proto)|res/.+\.(?:png|xml|webp|jpg|jpeg|json|ttf|otf)|"
                    r"assets/.+\.(?:js|css|json|html|txt|bin|wasm|png)|AndroidManifest\.xml|(?:consumer-rules|proguard-rules)\.pro)")
