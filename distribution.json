@@ -124,6 +124,25 @@
     "source": "0a06b5f3d105b4ccc0f78d8d2b15b42fc4290629",
     "tag": "0a06b5f-1"
   },
+  "eu.kanade.tachiyomi.extension.es.olympusscanlation": {
+    "code": 106006,
+    "components": [
+      "core",
+      "src/es/olympusscanlation"
+    ],
+    "hashes": {
+      "apk": "09ce2716b2788c7e1bcedcf7fda3bf5fc1c70de94d358dc6e1b843948d72e215",
+      "jar": "05e3f3de23509faaa247dd97dfb6b4d08f16c98fe77665b47c8ad4782a5e410e"
+    },
+    "ids": [
+      "1596411039134168890"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.olympusscanlation-v1.6.6.apk",
+    "source": "0a06b5f3d105b4ccc0f78d8d2b15b42fc4290629",
+    "tag": "0a06b5f-1"
+  },
   "eu.kanade.tachiyomi.extension.pt.hentaitecanet": {
     "code": 106065,
     "components": [
