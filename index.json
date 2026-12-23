@@ -290,13 +290,13 @@
         "name": "ManhwaWeb",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwaweb",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.manhwaweb-v1.6.17.apk",
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-es.manhwaweb-v1.6.18.apk",
           "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.es.manhwaweb.png",
-          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.manhwaweb-v1.6.17.jar"
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-es.manhwaweb-v1.6.18.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106017",
-        "versionName": "1.6.17",
+        "versionCode": "106018",
+        "versionName": "1.6.18",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {

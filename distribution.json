@@ -105,6 +105,25 @@
     "source": "216ab6d473dc983c386965e5124ccc1d61b777c2",
     "tag": "216ab6d"
   },
+  "eu.kanade.tachiyomi.extension.es.manhwaweb": {
+    "code": 106018,
+    "components": [
+      "core",
+      "src/es/manhwaweb"
+    ],
+    "hashes": {
+      "apk": "62880b6297833931ab86af053322c065e840e93d809525e53f29ba64e95ee020",
+      "jar": "01c3a99ddf9dc608985be52cfe6937c76c98534542e44537127a26a4d4a85746"
+    },
+    "ids": [
+      "5943212552955476721"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.manhwaweb-v1.6.18.apk",
+    "source": "0a06b5f3d105b4ccc0f78d8d2b15b42fc4290629",
+    "tag": "0a06b5f-1"
+  },
   "eu.kanade.tachiyomi.extension.pt.hentaitecanet": {
     "code": 106065,
     "components": [
