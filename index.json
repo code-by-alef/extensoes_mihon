@@ -590,13 +590,13 @@
         "name": "Tia Manhwa",
         "packageName": "eu.kanade.tachiyomi.extension.pt.tiamanhwa",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.tiamanhwa-v1.6.68.apk",
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.tiamanhwa-v1.6.70.apk",
           "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.tiamanhwa.png",
-          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.tiamanhwa-v1.6.68.jar"
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.tiamanhwa-v1.6.70.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106068",
-        "versionName": "1.6.68",
+        "versionCode": "106070",
+        "versionName": "1.6.70",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

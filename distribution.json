@@ -203,7 +203,7 @@
     "tag": "755aba3-3"
   },
   "eu.kanade.tachiyomi.extension.pt.tiamanhwa": {
-    "code": 106068,
+    "code": 106070,
     "components": [
       "core",
       "lib-multisrc/madara",
@@ -211,16 +211,16 @@
       "src/pt/tiamanhwa"
     ],
     "hashes": {
-      "apk": "1b8f2e1fc7c028cd62fbd849986343d93c5123004cde08320886265d74d2e6d2",
-      "jar": "f6e0bd3b93eb0ffbe2b29c667a3aba1a52905bf503d6fd94e1e9d6df15cd6d69"
+      "apk": "73363f5d1f9c51001ff7d96c1691a1b1ab6dbcfe8691ecd371d9b86d89108f4c",
+      "jar": "32a50162a648e09442a6895a25b4af8b39f43d35ec592a0add6aa5adffce1906"
     },
     "ids": [
       "8823653003339002799"
     ],
     "license": "Apache-2.0",
     "method": "official",
-    "original": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-pt.tiamanhwa-v1.6.68.apk",
-    "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
-    "tag": "f8ef75b"
+    "original": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-pt.tiamanhwa-v1.6.70.apk",
+    "source": "216ab6d473dc983c386965e5124ccc1d61b777c2",
+    "tag": "216ab6d"
   }
 }

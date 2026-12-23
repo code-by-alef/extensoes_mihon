@@ -1,6 +1,6 @@
 Keiyoushi contributors · eu.kanade.tachiyomi.extension.pt.tiamanhwa
-https://github.com/keiyoushi/extensions-source/tree/f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc
-https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-pt.tiamanhwa-v1.6.68.apk
+https://github.com/keiyoushi/extensions-source/tree/216ab6d473dc983c386965e5124ccc1d61b777c2
+https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-pt.tiamanhwa-v1.6.70.apk
 core, lib-multisrc/madara, lib/i18n, src/pt/tiamanhwa
 Mihon: APK re-signed by the personal repository. Original JAR unchanged.
 
