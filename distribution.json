@@ -163,7 +163,7 @@
     "tag": "0a06b5f-1"
   },
   "eu.kanade.tachiyomi.extension.pt.hentaitecanet": {
-    "code": 106065,
+    "code": 106067,
     "components": [
       "core",
       "lib-multisrc/madara",
@@ -171,17 +171,17 @@
       "src/pt/hentaitecanet"
     ],
     "hashes": {
-      "apk": "5d3bc47217ad55a1f19fe45f19e4b67e48e41573b315a945fff45f77e4cfaff4",
-      "jar": "6a681446b049ee4fd3895d47096f97ede7d9ca050111e6cb1a3eb8ea77b2af37"
+      "apk": "010c6cfb418c83793ed6573db63dee0607aeaa0e4d8686fdb00e5735f7a0b31a",
+      "jar": "bfb5ca28ef98f5be862dda71b842d6e87e820118620d12b102df31d0e6d69c2b"
     },
     "ids": [
       "275884630511919537"
     ],
     "license": "Apache-2.0",
     "method": "official",
-    "original": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-pt.hentaitecanet-v1.6.65.apk",
-    "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
-    "tag": "f8ef75b"
+    "original": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-pt.hentaitecanet-v1.6.67.apk",
+    "source": "216ab6d473dc983c386965e5124ccc1d61b777c2",
+    "tag": "216ab6d"
   },
   "eu.kanade.tachiyomi.extension.pt.megahentai": {
     "code": 106001,

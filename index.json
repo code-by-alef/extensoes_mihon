@@ -464,13 +464,13 @@
         "name": "Hentai Teca.net",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaitecanet",
         "resources": {
-          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.hentaitecanet-v1.6.65.apk",
+          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.hentaitecanet-v1.6.67.apk",
           "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.hentaitecanet.png",
-          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.hentaitecanet-v1.6.65.jar"
+          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.hentaitecanet-v1.6.67.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106067",
+        "versionName": "1.6.67",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
