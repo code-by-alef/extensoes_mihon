@@ -24,7 +24,11 @@ KEY = "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
 PERSONAL = "6e6be06042e9a4a7c641fc5acd2144beae6dee3cba0cb6e09a0d83a20e21508c"
 LICENSE = "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
 ASSET = re.compile(r"https://github\.com/keiyoushi/extensions/releases/download/([\w.-]+)/([\w.-]+)")
-ICON = re.compile(r"https://cdn\.jsdelivr\.net/gh/keiyoushi/extensions-source@[\w.-]+/(src/\w+/\w+)/res/mipmap-xhdpi/ic_launcher\.png")
+ICON = re.compile(
+    r"https://cdn\.jsdelivr\.net/gh/keiyoushi/extensions-source@[\w.-]+/"
+    r"(?:(?P<module>src/\w+/\w+)|lib-multisrc/[\w-]+)/res/mipmap-(?P<density>xhdpi|xxxhdpi)/ic_launcher\.png"
+)
+ICON_DENSITIES = {"xhdpi": 320, "xxxhdpi": 640}
 CHROMIUM_LICENSE = "8c19aaf4ec1d6a59bb2c946461110cc5aac2bdc5b9d2d79336e46354fc9f1d8a"
 CHROMIUM_PATH = "lib/cronetruntime/resources/chromium/LICENSE"
 NOTICE = re.compile(r"(?i)(?:^|/)(?:licen[cs]e|notice|copying|copyright|attribution|authors)(?:[.-]|$)")
@@ -35,10 +39,13 @@ def sha(data):
 
 
 def api(project, endpoint):
+    from mihon_actions import gh
+
     path = f"repos/{project}/{endpoint}"
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return json.loads(gh("api", path))
     response = catalogs.fetch("https://api.github.com/" + path, 16*1024*1024)
     if response["status"] in {403, 429}:
-        from mihon_actions import gh
         return json.loads(gh("api", path))
     if response["status"] != 200 or response["limited"]:
         raise ValueError(f"Consulta ao GitHub falhou (HTTP {response['status']}).")
@@ -75,14 +82,11 @@ def identity(row):
 
 def module_for(row):
     icon = ICON.fullmatch(row["icon"])
-    if not icon and re.fullmatch(r"https://cdn\.jsdelivr\.net/gh/keiyoushi/extensions-source@[\w.-]+/"
-                                 r"lib-multisrc/[\w-]+/res/mipmap-xhdpi/ic_launcher\.png", row["icon"]):
-        path = "src/"+row["package"].removeprefix(PREFIX).replace(".", "/")
+    if icon:
+        path = icon["module"] or "src/" + row["package"].removeprefix(PREFIX).replace(".", "/")
         if MODULE.fullmatch(path):
             return path
-    if not icon or not MODULE.fullmatch(icon[1]):
-        raise ValueError("Origem do ícone ou módulo oficial não reconhecida.")
-    return icon[1]
+    raise ValueError("Origem do ícone ou módulo oficial não reconhecida.")
 
 
 def check(row, package, expected_ids):
@@ -248,8 +252,12 @@ def download(row, directory):
     files, meta = verify_apk(directory/"original.apk", row, KEY)
     verify_jar(directory/"original.jar", row)
     icon = catalogs.content(row["icon"], 1024*1024)
-    signed_icon = verified_icon(directory, meta["iconPath"], icon)
-    if files.get(meta["iconPath"]) != sha(signed_icon):
+    density = ICON_DENSITIES[ICON.fullmatch(row["icon"])["density"]]
+    icon_path = meta["iconPaths"].get(density)
+    if not icon_path:
+        raise ValueError(f"O APK oficial não contém o ícone de densidade {density} anunciado no catálogo.")
+    signed_icon = verified_icon(directory, icon_path, icon)
+    if files.get(icon_path) != sha(signed_icon):
         raise ValueError("Ícone do APK alterado durante a validação.")
     (directory/"icon.png").write_bytes(signed_icon)
     if sha((Path(__file__).resolve().parents[1]/"LICENSE").read_bytes().replace(b"\r\n", b"\n")) != LICENSE:

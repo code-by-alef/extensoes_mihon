@@ -81,10 +81,11 @@ def inspect_apk(apk: Path, *, require_usagi_api: bool = True) -> dict:
     if require_usagi_api and lib not in {"1.4", "1.5", "1.6"}:
         raise ValueError(f"API de extensão {lib} incompatível com o TsukiMix do Usagi 1.2.")
 
-    icon = re.search(r"^application-icon-320:'([^']+)'", badging.stdout, re.M)
+    icons = {int(density): path for density, path in
+             re.findall(r"^application-icon-(\d+):'([^']+)'", badging.stdout, re.M)}
     return {
         "package": package[1], "versionCode": package[2], "versionName": package[3],
-        "entrypoint": entry[1], "extensionLib": lib, "iconPath": icon[1] if icon else None,
+        "entrypoint": entry[1], "extensionLib": lib, "iconPath": icons.get(320), "iconPaths": icons,
     }
 
 
