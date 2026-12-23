@@ -21,7 +21,7 @@
     "tag": "216ab6d"
   },
   "eu.kanade.tachiyomi.extension.en.hentai4free": {
-    "code": 106065,
+    "code": 106067,
     "components": [
       "core",
       "lib-multisrc/madara",
@@ -29,17 +29,17 @@
       "src/en/hentai4free"
     ],
     "hashes": {
-      "apk": "e4be2d38cd084542716702ec55dd2a99cef9da25c4385dad101875ad0086860e",
-      "jar": "f8ca7d93bd9c737a593bada1be555922939735967f325b45d9d11f5990919520"
+      "apk": "33a9abd07a5d3aaadc19a23cef4d79fbbe848fd4487bc2d41e0ed73f89ffaed6",
+      "jar": "e75e80e8eca532ec5ce9a6937183442b469b5fa95f07651f9f82eae3d2edca8f"
     },
     "ids": [
       "6625474581258090106"
     ],
     "license": "Apache-2.0",
     "method": "official",
-    "original": "https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-en.hentai4free-v1.6.65.apk",
-    "source": "f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc",
-    "tag": "f8ef75b"
+    "original": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-en.hentai4free-v1.6.67.apk",
+    "source": "216ab6d473dc983c386965e5124ccc1d61b777c2",
+    "tag": "216ab6d"
   },
   "eu.kanade.tachiyomi.extension.en.mangakatana": {
     "code": 106003,

@@ -1,6 +1,6 @@
 Keiyoushi contributors · eu.kanade.tachiyomi.extension.en.hentai4free
-https://github.com/keiyoushi/extensions-source/tree/f8ef75b49256ddacb56b2595b1e5a5d1de0b4afc
-https://github.com/keiyoushi/extensions/releases/download/f8ef75b/tachiyomi-en.hentai4free-v1.6.65.apk
+https://github.com/keiyoushi/extensions-source/tree/216ab6d473dc983c386965e5124ccc1d61b777c2
+https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-en.hentai4free-v1.6.67.apk
 core, lib-multisrc/madara, lib/i18n, src/en/hentai4free
 Mihon: APK re-signed by the personal repository. Original JAR unchanged.
 
