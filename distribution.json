@@ -143,6 +143,25 @@
     "source": "0a06b5f3d105b4ccc0f78d8d2b15b42fc4290629",
     "tag": "0a06b5f-1"
   },
+  "eu.kanade.tachiyomi.extension.es.tmohentaiunoriginal": {
+    "code": 106003,
+    "components": [
+      "core",
+      "src/es/tmohentaiunoriginal"
+    ],
+    "hashes": {
+      "apk": "43a58eb5728865784acff8697d1c17dc3ca94c807ef4034ad4553b419f35bd23",
+      "jar": "836a6c54c7b313b3006ef5e42476bc657c6bf8edd25498261d02a977f704bfad"
+    },
+    "ids": [
+      "6465093267346907024"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.tmohentaiunoriginal-v1.6.3.apk",
+    "source": "0a06b5f3d105b4ccc0f78d8d2b15b42fc4290629",
+    "tag": "0a06b5f-1"
+  },
   "eu.kanade.tachiyomi.extension.pt.hentaitecanet": {
     "code": 106065,
     "components": [
