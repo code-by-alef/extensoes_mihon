@@ -67,6 +67,25 @@
     ],
     "method": "custom"
   },
+  "eu.kanade.tachiyomi.extension.es.leermangaesp": {
+    "code": 106002,
+    "components": [
+      "core",
+      "src/es/leermangaesp"
+    ],
+    "hashes": {
+      "apk": "c8a9f6953c5938e6f4b90332005b27021fc93828fcc08f4e3378e0acd9c2c824",
+      "jar": "ebd05647e2daeab20496e10d4797c20590d405ada7f0eccad861d4d846936cf0"
+    },
+    "ids": [
+      "8196066207928937350"
+    ],
+    "license": "Apache-2.0",
+    "method": "official",
+    "original": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-1/tachiyomi-es.leermangaesp-v1.6.2.apk",
+    "source": "0a06b5f3d105b4ccc0f78d8d2b15b42fc4290629",
+    "tag": "0a06b5f-1"
+  },
   "eu.kanade.tachiyomi.extension.es.mangacrab": {
     "code": 106027,
     "components": [
