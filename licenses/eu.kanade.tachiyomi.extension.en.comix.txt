@@ -1,6 +1,6 @@
 Keiyoushi contributors · eu.kanade.tachiyomi.extension.en.comix
-https://github.com/keiyoushi/extensions-source/tree/755aba3059995425eeab7353ea83990c944e5032
-https://github.com/keiyoushi/extensions/releases/download/755aba3-0/tachiyomi-en.comix-v1.6.70.apk
+https://github.com/keiyoushi/extensions-source/tree/216ab6d473dc983c386965e5124ccc1d61b777c2
+https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-en.comix-v1.6.71.apk
 core, lib/cronet, lib/cronetruntime, src/en/comix
 Mihon: APK re-signed by the personal repository. Original JAR unchanged.
 
