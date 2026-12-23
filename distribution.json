@@ -87,23 +87,23 @@
     "tag": "0a06b5f-1"
   },
   "eu.kanade.tachiyomi.extension.es.mangacrab": {
-    "code": 106027,
+    "code": 106030,
     "components": [
       "core",
       "src/es/mangacrab"
     ],
     "hashes": {
-      "apk": "a1ddd8aeedc9b9cd3f7422dcb3302b03675b0f6660078a8dd3043d91cbc94db9",
-      "jar": "ddd4b95165213ccb5fc4578eeccabb9eb3da55dfcf721b0f9e26e9a53a8d191c"
+      "apk": "380e03470b9ba241e4625ecc65d6c6acb43587f2137dd60ab064a369f5a2d7ee",
+      "jar": "373f4b3fe1eda28f027b59cf9ac195433f2d0a1e11efd1f42c59a854428537d9"
     },
     "ids": [
       "6167683270485370369"
     ],
     "license": "Apache-2.0",
     "method": "official",
-    "original": "https://github.com/keiyoushi/extensions/releases/download/755aba3-1/tachiyomi-es.mangacrab-v1.6.27.apk",
-    "source": "755aba3059995425eeab7353ea83990c944e5032",
-    "tag": "755aba3-1"
+    "original": "https://github.com/keiyoushi/extensions/releases/download/216ab6d/tachiyomi-es.mangacrab-v1.6.30.apk",
+    "source": "216ab6d473dc983c386965e5124ccc1d61b777c2",
+    "tag": "216ab6d"
   },
   "eu.kanade.tachiyomi.extension.pt.hentaitecanet": {
     "code": 106065,
