@@ -202,6 +202,36 @@
     "source": "755aba3059995425eeab7353ea83990c944e5032",
     "tag": "755aba3-3"
   },
+  "eu.kanade.tachiyomi.extension.pt.sakuramangas": {
+    "code": 106002,
+    "ids": [
+      "5312747352055987615"
+    ],
+    "method": "local",
+    "removed": "cc4f34fca0e35d7b3b06e4374eb94160a140ce00",
+    "snapshot": {
+      "apk": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.sakuramangas-v1.6.2.apk",
+      "classification": "MIXED",
+      "code": 106002,
+      "duplicate": false,
+      "icon": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.sakuramangas.png",
+      "jar": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.sakuramangas-v1.6.2.jar",
+      "lib": "1.6",
+      "name": "Sakura Mangás",
+      "package": "eu.kanade.tachiyomi.extension.pt.sakuramangas",
+      "sources": [
+        {
+          "id": "5312747352055987615",
+          "lang": "pt-BR",
+          "message": "",
+          "mirrors": [],
+          "name": "Sakura Mangás",
+          "url": "https://sakuramangas.org"
+        }
+      ],
+      "version": "1.6.2"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.tiamanhwa": {
     "code": 106070,
     "components": [

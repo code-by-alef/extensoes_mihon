@@ -566,27 +566,6 @@
         ]
       },
       {
-        "name": "Sakura Mang\u00e1s",
-        "packageName": "eu.kanade.tachiyomi.extension.pt.sakuramangas",
-        "resources": {
-          "apkUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/apk/tachiyomi-pt.sakuramangas-v1.6.2.apk",
-          "iconUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/icon/eu.kanade.tachiyomi.extension.pt.sakuramangas.png",
-          "jarUrl": "https://github.com/code-by-alef/extensoes_mihon/raw/repo/jar/tachiyomi-pt.sakuramangas-v1.6.2.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "5312747352055987615",
-            "name": "Sakura Mang\u00e1s",
-            "language": "pt-BR",
-            "homeUrl": "https://sakuramangas.org"
-          }
-        ]
-      },
-      {
         "name": "Tia Manhwa",
         "packageName": "eu.kanade.tachiyomi.extension.pt.tiamanhwa",
         "resources": {
